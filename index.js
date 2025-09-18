@@ -17,5 +17,7 @@ mongoose.connect(MONGOURL).then(() => {
         console.log(`Server is running on port ${PORT}`);
     });
 });
-
+app.get((req, res)=>{
+res.send('hello')
+})
 app.use('/api/courses', route);
